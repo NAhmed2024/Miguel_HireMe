@@ -1,0 +1,30 @@
+html {
+  height: 100%;
+    background-color: lightblue;
+    background-image: url("paper.gif");
+  background: 50% 50% no-repeat
+  div {
+  border: 1px solid gray;
+  padding: 8px;
+}
+div {
+  padding: 70px;
+  border: 1px solid #4CAF50;
+}
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  color: darkblue;
+}
+
+p {
+  text-indent: 50px;
+  text-align: justify;
+  
+  letter-spacing: 4px;
+}
+
+a {
+  text-decoration: none;
+  color: #008CBA;
+}
