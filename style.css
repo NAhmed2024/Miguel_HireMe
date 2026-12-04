@@ -1,8 +1,7 @@
 html {
   height: 100%;
+    background-image: url("bb.jpg");
     background-color: lightblue;
-  background-image: url("bb.jpg");
-  background: 50% 50% no-repeat
   div {
   border: 1px solid gray;
   padding: 8px;
