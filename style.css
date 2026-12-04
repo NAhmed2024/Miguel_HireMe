@@ -13,12 +13,13 @@ div {
 h1 {
   text-align: center;
   text-transform: uppercase;
-  color: darkblue;
+  color: white;
 }
 
 p {
   text-indent: 50px;
   text-align: justify;
+  color: white;
   
   letter-spacing: 4px;
 }
